@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#05070f;
+  --panel:#0b1020;
+  --accent:#facc15;
+  --muted:#9aa4c7;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+body{
+  background:
+    radial-gradient(circle at 10% 10%, #1a2140, transparent 40%),
+    radial-gradient(circle at 90% 20%, #3b2f10, transparent 35%),
+    var(--bg);
+  color:white;
+  overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:35px 110px;
+}
+
+nav h1{
+  font-size:20px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+nav h1 span{ color:var(--accent); }
+
+nav a{
+  text-decoration:none;
+  color:var(--muted);
+  margin-left:35px;
+  font-size:14px;
+}
+
+nav a:hover{ color:var(--accent); }
+
+/* HERO */
+.hero{
+  padding:120px 110px 80px;
+  display:grid;
+  grid-template-columns:1.4fr 1fr;
+  gap:80px;
+}
+
+.hero h2{
+  font-size:76px;
+  line-height:1;
+  font-weight:900;
+}
+
+.hero h2 span{
+  color:var(--accent);
+}
+
+.hero p{
+  margin-top:30px;
+  font-size:17px;
+  max-width:560px;
+  line-height:1.9;
+  color:var(--muted);
+}
+
+.hero-actions{
+  margin-top:45px;
+}
+
+.hero-actions a{
+  display:inline-block;
+  padding:16px 38px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  margin-right:18px;
+}
+
+.primary{
+  background:var(--accent);
+  color:#000;
+  box-shadow:0 0 60px rgba(250,204,21,0.35);
+}
+
+.secondary{
+  border:1px solid var(--accent);
+  color:var(--accent);
+}
+
+/* IMAGE */
+.hero-visual{
+  position:relative;
+}
+
+.hero-visual img{
+  width:360px;
+  border-radius:22px;
+  box-shadow:0 40px 120px rgba(0,0,0,0.9);
+}
+
+/* STATS */
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:100px;
+  padding:80px 0;
+}
+
+.stats h3{
+  font-size:44px;
+  color:var(--accent);
+}
+
+.stats p{
+  color:var(--muted);
+  font-size:14px;
+  text-align:center;
+}
+
+/* SKILLS */
+.skills{
+  padding:120px 110px;
+}
+
+.skills h2{
+  font-size:48px;
+  margin-bottom:60px;
+}
+
+.skill-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:40px;
+}
+
+.skill{
+  background:linear-gradient(160deg,#0b1020,#060914);
+  padding:40px;
+  border-radius:22px;
+  transition:0.4s;
+  border:1px solid rgba(255,255,255,0.05);
+}
+
+.skill:hover{
+  transform:translateY(-14px);
+  box-shadow:0 40px 90px rgba(0,0,0,0.8);
+}
+
+.skill h3{
+  color:var(--accent);
+  margin-bottom:14px;
+}
+
+.skill p{
+  color:var(--muted);
+  line-height:1.7;
+  font-size:14px;
+}
+
+/* CTA */
+.cta{
+  padding:120px;
+  text-align:center;
+  background:radial-gradient(circle,#1a2140,transparent 60%);
+}
+
+.cta h2{
+  font-size:52px;
+  margin-bottom:25px;
+}
+
+.cta p{
+  color:var(--muted);
+  margin-bottom:35px;
+}
+
+.cta a{
+  padding:18px 46px;
+  background:var(--accent);
+  color:#000;
+  text-decoration:none;
+  border-radius:14px;
+  font-weight:700;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  font-size:13px;
+  color:#6b7280;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>PORTFOLIO<span>.</span></h1>
+  <div>
+    <a href="#">Home</a>
+    <a href="#">Skills</a>
+    <a href="#">Work</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div>
+    <h2>Design.<br><span>Develop.</span><br>Dominate.</h2>
+    <p>
+      I craft visually striking, high-performance web experiences.
+      Focused on premium UI, modern frontend development, and
+      building digital products that stand out.
+    </p>
+    <div class="hero-actions">
+      <a href="#" class="primary">View Work</a>
+      <a href="#" class="secondary">Contact</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12">
+  </div>
+</section>
+
+<section class="stats">
+  <div>
+    <h3>30+</h3>
+    <p>Projects</p>
+  </div>
+  <div>
+    <h3>2+</h3>
+    <p>Years Experience</p>
+  </div>
+  <div>
+    <h3>100%</h3>
+    <p>Quality Focus</p>
+  </div>
+</section>
+
+<section class="skills">
+  <h2>Core Expertise</h2>
+  <div class="skill-grid">
+    <div class="skill">
+      <h3>UI / UX Design</h3>
+      <p>High-impact layouts with strong visual hierarchy and clarity.</p>
+    </div>
+    <div class="skill">
+      <h3>Frontend Engineering</h3>
+      <p>Responsive, optimized interfaces using modern CSS practices.</p>
+    </div>
+    <div class="skill">
+      <h3>Creative Direction</h3>
+      <p>Turning ideas into polished digital experiences.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Let’s Build Something Iconic</h2>
+  <p>Available for projects, internships, and collaborations.</p>
+  <a href="mailto:youremail@example.com">Start a Conversation</a>
+</section>
+
+<footer>
+© 2025 • Personal Portfolio
+</footer>
+
+</body>
+</html>
